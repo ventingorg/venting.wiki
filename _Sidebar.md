@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Garz4/venting/main/docs/imgs/venting-logo.png" alt="venting" height="20px" >
+# <img src="https://raw.githubusercontent.com/Garz4/venting/main/docs/imgs/venting-logo.png" alt="venting" height="30px" >
 * [What is all of this]()
 
 ### For No One
