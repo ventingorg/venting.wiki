@@ -1,9 +1,13 @@
 # venting
-* [Lorem ipsum](placeholder)
+* [What is all of this]()
 
 ### For No One
-* [Lorem ipsum](placeholder)
+* [About]()
+* [Documentation]()
+* [Try it out]()
 
 ### Days Without Alcohol
-* [Lorem ipsum](placeholder)
+* [About]()
+* [Documentation]()
+* [Try it out]()
 
